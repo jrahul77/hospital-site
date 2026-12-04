@@ -7,13 +7,13 @@ export const APP_CONFIG = {
   frontendPort: 3005,
   navShowcaseLabel: "Doctors & Specialties",
   theme: {
-  "heroBg": "from-[#042F2E] via-[#0F766E] to-[#115E59]",
-  "accentBg": "bg-sky-600 hover:bg-sky-700 text-white",
-  "accentText": "text-teal-700",
-  "accentSoft": "bg-teal-50 text-teal-900 border-teal-200",
-  "badgeDark": "bg-teal-400/15 text-teal-200 border-teal-400/30",
-  "surfaceTint": "bg-teal-50/30",
-  "primaryHex": "#0F766E",
+  "heroBg": "from-[#F2F9F7] via-[#F7FCFA] to-[#FFFFFF]",
+  "accentBg": "bg-[#0D5C56] hover:bg-[#094540] text-white",
+  "accentText": "text-[#0D5C56]",
+  "accentSoft": "bg-[#E6F4F0] text-[#0D5C56] border-[#D5E8E3]",
+  "badgeDark": "bg-[#E6F4F0] text-[#0D5C56] border-[#D5E8E3]",
+  "surfaceTint": "bg-[#F2F9F7]",
+  "primaryHex": "#0D5C56",
   "accentHex": "#0284C7"
 },
   inquiryTypes: [

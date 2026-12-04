@@ -93,35 +93,38 @@ export function ContactForm() {
     }
   }
 
+  const inputClass =
+    "w-full rounded-2xl border border-[#D5E8E3] bg-[#F7FCFA]/60 px-4 py-3 text-sm text-[#132A28] placeholder:text-[#4B6663]/60 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#0D5C56]/15 focus:border-[#0D5C56] transition";
+
   return (
     <form
       onSubmit={handleSubmit}
-      className="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm space-y-5"
+      className="bg-white rounded-3xl border border-[#D5E8E3] p-6 sm:p-9 shadow-[0_12px_32px_-12px_rgba(13,92,86,0.10)] space-y-6"
     >
       <div>
-        <h2 className="text-xl font-bold text-slate-900">Send Us an Inquiry</h2>
-        <p className="text-sm text-slate-500 mt-1">
+        <h2 className="font-display text-2xl font-bold text-[#132A28]">Send Us an Inquiry</h2>
+        <p className="text-sm text-[#4B6663] mt-1.5 leading-relaxed">
           Every submission is logged immediately in the {APP_CONFIG.brand} Laravel Admin Panel under Contact Inquiries.
         </p>
       </div>
 
       {result && (
         <div
-          className={`rounded-xl p-4 border flex items-start gap-3 text-sm ${
+          className={`rounded-2xl p-4 border flex items-start gap-3 text-sm ${
             result.type === "success"
-              ? "bg-emerald-50 border-emerald-200 text-emerald-900"
+              ? "bg-[#E6F4F0] border-[#10B981]/30 text-[#132A28]"
               : "bg-rose-50 border-rose-200 text-rose-900"
           }`}
         >
           {result.type === "success" ? (
-            <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
+            <CheckCircle2 className="w-5 h-5 text-[#10B981] shrink-0 mt-0.5" />
           ) : (
             <AlertCircle className="w-5 h-5 text-rose-600 shrink-0 mt-0.5" />
           )}
           <div>
             <div className="font-semibold">{result.message}</div>
             {result.ref && (
-              <div className="text-xs mt-1 font-mono bg-white/80 inline-block px-2 py-0.5 rounded border border-emerald-200">
+              <div className="text-xs mt-1.5 font-mono bg-white inline-block px-3 py-1 rounded-full border border-[#D5E8E3] text-[#0D5C56]">
                 Reference ID: {result.ref}
               </div>
             )}
@@ -131,7 +134,7 @@ export function ContactForm() {
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <div>
-          <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+          <label className="block text-xs font-semibold text-[#132A28] mb-1.5">
             Full Name *
           </label>
           <input
@@ -140,11 +143,11 @@ export function ContactForm() {
             value={name}
             onChange={(e) => setName(e.target.value)}
             placeholder="Your full name"
-            className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-slate-900/15 focus:border-slate-500"
+            className={inputClass}
           />
         </div>
         <div>
-          <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+          <label className="block text-xs font-semibold text-[#132A28] mb-1.5">
             Email Address *
           </label>
           <input
@@ -153,11 +156,11 @@ export function ContactForm() {
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             placeholder="you@example.com"
-            className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-slate-900/15 focus:border-slate-500"
+            className={inputClass}
           />
         </div>
         <div>
-          <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+          <label className="block text-xs font-semibold text-[#132A28] mb-1.5">
             Phone Number
           </label>
           <input
@@ -165,11 +168,11 @@ export function ContactForm() {
             value={phone}
             onChange={(e) => setPhone(e.target.value)}
             placeholder="+91 98765 43210"
-            className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-slate-900/15 focus:border-slate-500"
+            className={inputClass}
           />
         </div>
         <div>
-          <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+          <label className="block text-xs font-semibold text-[#132A28] mb-1.5">
             Organization / Affiliation
           </label>
           <input
@@ -177,20 +180,20 @@ export function ContactForm() {
             value={organization}
             onChange={(e) => setOrganization(e.target.value)}
             placeholder="Company, family, or institute name"
-            className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-slate-900/15 focus:border-slate-500"
+            className={inputClass}
           />
         </div>
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <div className="sm:col-span-2">
-          <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+          <label className="block text-xs font-semibold text-[#132A28] mb-1.5">
             Inquiry Category
           </label>
           <select
             value={inquiryType}
             onChange={(e) => setInquiryType(e.target.value)}
-            className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 bg-white focus:outline-none focus:ring-2 focus:ring-slate-900/15 focus:border-slate-500"
+            className={inputClass}
           >
             {APP_CONFIG.inquiryTypes.map((t) => (
               <option key={t.value} value={t.value}>
@@ -202,7 +205,7 @@ export function ContactForm() {
 
         {APP_CONFIG.extraFields.map((field) => (
           <div key={field.key}>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+            <label className="block text-xs font-semibold text-[#132A28] mb-1.5">
               {field.label}
             </label>
             <input
@@ -212,14 +215,14 @@ export function ContactForm() {
                 setExtra((prev) => ({ ...prev, [field.key]: e.target.value }))
               }
               placeholder={field.placeholder}
-              className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-slate-900/15 focus:border-slate-500"
+              className={inputClass}
             />
           </div>
         ))}
       </div>
 
       <div>
-        <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+        <label className="block text-xs font-semibold text-[#132A28] mb-1.5">
           Subject *
         </label>
         <input
@@ -228,12 +231,12 @@ export function ContactForm() {
           value={subject}
           onChange={(e) => setSubject(e.target.value)}
           placeholder="How can our team assist you?"
-          className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-slate-900/15 focus:border-slate-500"
+          className={inputClass}
         />
       </div>
 
       <div>
-        <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+        <label className="block text-xs font-semibold text-[#132A28] mb-1.5">
           Message *
         </label>
         <textarea
@@ -243,14 +246,14 @@ export function ContactForm() {
           value={message}
           onChange={(e) => setMessage(e.target.value)}
           placeholder="Share relevant details, preferred dates, or questions..."
-          className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-slate-900/15 focus:border-slate-500"
+          className={inputClass}
         />
       </div>
 
       <button
         type="submit"
         disabled={submitting}
-        className={`w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold shadow-sm transition disabled:opacity-60 ${APP_CONFIG.theme.accentBg}`}
+        className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full text-sm font-semibold bg-[#0D5C56] hover:bg-[#094540] text-white shadow-[0_10px_24px_-8px_rgba(13,92,86,0.35)] transition disabled:opacity-60"
       >
         {submitting ? (
           <>

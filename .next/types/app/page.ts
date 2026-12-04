@@ -1,4 +1,4 @@
-// File: /home/hexpit/themestacker/next-apps/hospital/src/app/page.tsx
+// File: /Users/hexpit/themestacker/hospital-site/src/app/page.tsx
 import * as entry from '../../../src/app/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 
