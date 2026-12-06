@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Outfit, Nunito_Sans } from "next/font/google";
 import "./globals.css";
+import { BRAND_LOGO_TEXT } from "@/lib/defaults";
 
 const fontDisplay = Outfit({
   subsets: ["latin"],
@@ -15,9 +16,9 @@ const fontBody = Nunito_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "thrumble.hospital — Multi-Specialty Medical Center & HIPAA-Compliant EHR",
+  title: `${BRAND_LOGO_TEXT} — Multi-Specialty Medical Center & HIPAA-Compliant EHR`,
   description:
-    "Find board-certified MD/DO specialists across departments, explore CAP-accredited laboratory and radiology diagnostics, check medical center campuses, and book care inquiries — powered directly by thrumble.hospital ERP.",
+    `Find board-certified MD/DO specialists across departments, explore CAP-accredited laboratory and radiology diagnostics, check medical center campuses, and book care inquiries — powered directly by ${BRAND_LOGO_TEXT} ERP.`,
 };
 
 export default function RootLayout({

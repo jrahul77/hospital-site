@@ -1,8 +1,15 @@
 import type { CmsContent } from "./types";
 
+export const BRAND_LOGO_TEXT =
+  process.env.NEXT_PUBLIC_LOGO_TEXT?.trim() || "ThemeStacker Hospital";
+
+export const FOOTER_CREDITS =
+  process.env.NEXT_PUBLIC_FOOTER_CREDITS?.trim() || "Copyright ThemeStacker";
+
 export const APP_CONFIG = {
   slug: "hospital",
-  brand: "thrumble.hospital",
+  brand: BRAND_LOGO_TEXT,
+  footerCredits: FOOTER_CREDITS,
   defaultApiUrl: "http://127.0.0.1:8005",
   frontendPort: 3005,
   navShowcaseLabel: "Doctors & Specialties",
@@ -75,14 +82,14 @@ export const APP_CONFIG = {
 } as const;
 
 export const DEFAULT_CMS: CmsContent = {
-  "site_name": "thrumble.hospital",
+  "site_name": BRAND_LOGO_TEXT,
   "tagline": "Multi-Specialty Hospital & Unified Clinical Care ERP",
-  "logo_text": "thrumble.hospital",
+  "logo_text": BRAND_LOGO_TEXT,
   "announcement_bar": "24\u00d77 Emergency, ICU & Trauma Care Active \u2022 Book Specialist Outpatient & Telehealth Visits Online",
   "announcement_active": true,
   "hero_badge": "Joint Commission Accredited \u2022 HIPAA-Compliant EHR",
   "hero_title": "Compassionate Multi-Specialty Care Backed by Real-Time Clinical Intelligence",
-  "hero_subtitle": "Find board-certified MD/DO specialists across departments, explore CAP-accredited laboratory and radiology diagnostics, check medical center campuses, and book care inquiries \u2014 powered directly by thrumble.hospital ERP.",
+  "hero_subtitle": `Find board-certified MD/DO specialists across departments, explore CAP-accredited laboratory and radiology diagnostics, check medical center campuses, and book care inquiries \u2014 powered directly by ${BRAND_LOGO_TEXT} ERP.`,
   "hero_cta_text": "Book Appointment / Inquiry",
   "hero_cta_link": "/contact",
   "hero_secondary_cta_text": "Find a Specialist Doctor",
@@ -151,7 +158,7 @@ export const DEFAULT_CMS: CmsContent = {
     }
   ],
   "showcase_title": "Specialist Doctors, Clinical Departments & Diagnostics",
-  "showcase_subtitle": "Synced directly with our thrumble.hospital Laravel ERP \u2014 browse active departments, specialist clinicians, medical services, and diagnostic exams.",
+  "showcase_subtitle": `Synced directly with our ${BRAND_LOGO_TEXT} Laravel ERP \u2014 browse active departments, specialist clinicians, medical services, and diagnostic exams.`,
   "testimonials_json": [
     {
       "name": "Robert Callahan",
@@ -164,7 +171,7 @@ export const DEFAULT_CMS: CmsContent = {
       "name": "Dr. Megan Sorensen, MD",
       "role": "Senior Attending Physician",
       "organization": "Internal Medicine",
-      "quote": "Having patient histories, lab results, and radiology orders unified in thrumble.hospital lets us focus completely on clinical outcomes.",
+      "quote": `Having patient histories, lab results, and radiology orders unified in ${BRAND_LOGO_TEXT} lets us focus completely on clinical outcomes.`,
       "rating": 5
     },
     {
@@ -178,7 +185,7 @@ export const DEFAULT_CMS: CmsContent = {
   "faq_json": [
     {
       "question": "Are the doctors, departments, and diagnostic tests listed live?",
-      "answer": "Yes. Our directory of board-certified physicians, clinical departments, medical services, lab tests, radiology exams, and campuses is fetched live from thrumble.hospital ERP."
+      "answer": `Yes. Our directory of board-certified physicians, clinical departments, medical services, lab tests, radiology exams, and campuses is fetched live from ${BRAND_LOGO_TEXT} ERP.`
     },
     {
       "question": "How do I request an appointment or second opinion?",
@@ -197,9 +204,9 @@ export const DEFAULT_CMS: CmsContent = {
   "cta_banner_subtitle": "Reach our Patient Care Desk to schedule an outpatient visit, preventive health panel, or telehealth consultation.",
   "cta_banner_button_text": "Reach Patient Care Desk",
   "cta_banner_button_link": "/contact",
-  "about_title": "About thrumble.hospital",
+  "about_title": `About ${BRAND_LOGO_TEXT}`,
   "about_subtitle": "Delivering ethical, evidence-based healthcare supported by unified clinical technology.",
-  "about_story": "thrumble.hospital brings together board-certified MD/DO specialists, compassionate nursing teams, modern diagnostics, and unified clinical communications under one roof. Powered by our comprehensive HIPAA-compliant Hospital Management ERP, every department \u2014 from outpatient appointments and pathology labs to radiology, pharmacy, and inpatient care \u2014 works in seamless harmony for better patient outcomes.",
+  "about_story": `${BRAND_LOGO_TEXT} brings together board-certified MD/DO specialists, compassionate nursing teams, modern diagnostics, and unified clinical communications under one roof. Powered by our comprehensive HIPAA-compliant Hospital Management ERP, every department \u2014 from outpatient appointments and pathology labs to radiology, pharmacy, and inpatient care \u2014 works in seamless harmony for better patient outcomes.`,
   "mission": "To provide accessible, high-quality, patient-first medical care anchored in clinical excellence and transparent communication.",
   "vision": "To lead as a benchmark community hospital network where connected healthcare technology elevates healing and human dignity.",
   "values_json": [
@@ -238,9 +245,9 @@ export const DEFAULT_CMS: CmsContent = {
   "contact_address": "1400 Madison Street, Suite 200, Seattle, WA 98104",
   "business_hours": "Emergency: 24\u00d77 | Outpatient: Mon \u2013 Sat, 7:30 AM \u2013 7:00 PM PST",
   "map_embed_url": "",
-  "privacy_policy_content": "## 1. Healthcare & Inquiry Information Collected\nWhen you submit an appointment request, feedback, or general inquiry through thrumble.hospital, we collect your name, contact details, preferred department or physician, and non-emergency health inquiry notes.\n\n## 2. HIPAA & CCPA Compliance\nProtected Health Information (PHI) is handled strictly in accordance with the Health Insurance Portability and Accountability Act (HIPAA) and applicable state privacy laws including the California Consumer Privacy Act (CCPA). Your data is used to schedule consultations, coordinate diagnostics, respond to inquiries, and deliver clinical care.\n\n## 3. Security of Electronic Health Records\nMedical histories, e-prescriptions, lab results, and radiology reports are protected by end-to-end encryption, role-based clinical permissions, and audit logging.\n\n## 4. Non-Disclosure\nWe never sell patient data. Health information is disclosed only to treating clinicians, CAP-accredited diagnostic partners, health insurers (when authorized by you), or as mandated by U.S. federal and state public health law.\n\n## 5. Patient Rights\nTo request your Notice of Privacy Practices, update your contact information, or obtain copies of your medical records, contact our Privacy & Medical Records Officer at care@thrumble-hospital.org.",
-  "terms_of_service_content": "## 1. Not a Substitute for Emergency Care\nThis website and its inquiry forms are intended for general medical center information and non-emergency appointment requests. In a medical emergency, dial 911 or visit the nearest Emergency Department immediately.\n\n## 2. Physician Availability & Schedules\nSpecialist directories, outpatient hours, and service catalogs reflect live EHR listings and may occasionally adjust due to emergency procedures or clinical rounds.\n\n## 3. Billing, Insurance & Good Faith Estimates\nFinal diagnostic, outpatient, and inpatient charges are governed by our published chargemaster, your health insurance benefit terms, and the federal No Surprises Act Good Faith Estimate guidelines.\n\n## 4. Intellectual Property\nAll clinical articles, branding, and portal materials belong to thrumble.hospital.\n\n## 5. Governing Law\nThese terms are governed by the laws of the State of Washington and applicable U.S. federal healthcare regulations, under the jurisdiction of courts in King County, Washington.",
-  "footer_description": "Multi-specialty hospital & unified clinical care network powered by thrumble.hospital ERP.",
+  "privacy_policy_content": `## 1. Healthcare & Inquiry Information Collected\nWhen you submit an appointment request, feedback, or general inquiry through ${BRAND_LOGO_TEXT}, we collect your name, contact details, preferred department or physician, and non-emergency health inquiry notes.\n\n## 2. HIPAA & CCPA Compliance\nProtected Health Information (PHI) is handled strictly in accordance with the Health Insurance Portability and Accountability Act (HIPAA) and applicable state privacy laws including the California Consumer Privacy Act (CCPA). Your data is used to schedule consultations, coordinate diagnostics, respond to inquiries, and deliver clinical care.\n\n## 3. Security of Electronic Health Records\nMedical histories, e-prescriptions, lab results, and radiology reports are protected by end-to-end encryption, role-based clinical permissions, and audit logging.\n\n## 4. Non-Disclosure\nWe never sell patient data. Health information is disclosed only to treating clinicians, CAP-accredited diagnostic partners, health insurers (when authorized by you), or as mandated by U.S. federal and state public health law.\n\n## 5. Patient Rights\nTo request your Notice of Privacy Practices, update your contact information, or obtain copies of your medical records, contact our Privacy & Medical Records Officer at care@thrumble-hospital.org.`,
+  "terms_of_service_content": `## 1. Not a Substitute for Emergency Care\nThis website and its inquiry forms are intended for general medical center information and non-emergency appointment requests. In a medical emergency, dial 911 or visit the nearest Emergency Department immediately.\n\n## 2. Physician Availability & Schedules\nSpecialist directories, outpatient hours, and service catalogs reflect live EHR listings and may occasionally adjust due to emergency procedures or clinical rounds.\n\n## 3. Billing, Insurance & Good Faith Estimates\nFinal diagnostic, outpatient, and inpatient charges are governed by our published chargemaster, your health insurance benefit terms, and the federal No Surprises Act Good Faith Estimate guidelines.\n\n## 4. Intellectual Property\nAll clinical articles, branding, and portal materials belong to ${BRAND_LOGO_TEXT}.\n\n## 5. Governing Law\nThese terms are governed by the laws of the State of Washington and applicable U.S. federal healthcare regulations, under the jurisdiction of courts in King County, Washington.`,
+  "footer_description": `Multi-specialty hospital & unified clinical care network powered by ${BRAND_LOGO_TEXT} ERP.`,
   "social_links_json": {
     "linkedin": "https://linkedin.com/company/hospital-erp",
     "twitter": "https://x.com/hospital_erp",
