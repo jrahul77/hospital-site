@@ -19,11 +19,11 @@ export const APP_CONFIG = {
   inquiryTypes: [
   {
     "value": "opd_appointment",
-    "label": "Book Specialist OPD Appointment"
+    "label": "Book Specialist Outpatient Appointment"
   },
   {
     "value": "health_package",
-    "label": "Preventive Health Checkup Package"
+    "label": "Preventive Health Screening Panel"
   },
   {
     "value": "diagnostics",
@@ -31,7 +31,7 @@ export const APP_CONFIG = {
   },
   {
     "value": "tele_consult",
-    "label": "Video / Tele-Consultation"
+    "label": "Telehealth / Video Consultation"
   },
   {
     "value": "general",
@@ -47,14 +47,14 @@ export const APP_CONFIG = {
   {
     "key": "preferred_date",
     "label": "Preferred Appointment Date",
-    "placeholder": "e.g., Tomorrow Morning / 12 Dec"
+    "placeholder": "e.g., Tomorrow Morning / Dec 12"
   }
 ],
   workflowSteps: [
   {
     "step": "01",
     "title": "Choose Specialist or Service",
-    "desc": "Browse live clinical departments, specialist doctors, and diagnostic modalities."
+    "desc": "Browse live clinical departments, board-certified specialists, and diagnostic modalities."
   },
   {
     "step": "02",
@@ -64,7 +64,7 @@ export const APP_CONFIG = {
   {
     "step": "03",
     "title": "Unified Clinical Consultation",
-    "desc": "OPD visits, lab orders, radiology scans, and e-prescriptions connect under one patient record."
+    "desc": "Outpatient visits, lab orders, radiology scans, and e-prescriptions connect under one HIPAA-compliant EHR."
   },
   {
     "step": "04",
@@ -78,11 +78,11 @@ export const DEFAULT_CMS: CmsContent = {
   "site_name": "thrumble.hospital",
   "tagline": "Multi-Specialty Hospital & Unified Clinical Care ERP",
   "logo_text": "thrumble.hospital",
-  "announcement_bar": "24\u00d77 Emergency, ICU & Trauma Care Active \u2022 Book Specialist OPD & Tele-Consultations Online",
+  "announcement_bar": "24\u00d77 Emergency, ICU & Trauma Care Active \u2022 Book Specialist Outpatient & Telehealth Visits Online",
   "announcement_active": true,
-  "hero_badge": "NABH-Grade Clinical Care \u2022 Live Hospital ERP",
+  "hero_badge": "Joint Commission Accredited \u2022 HIPAA-Compliant EHR",
   "hero_title": "Compassionate Multi-Specialty Care Backed by Real-Time Clinical Intelligence",
-  "hero_subtitle": "Find specialist doctors across departments, explore NABL-grade laboratory and radiology diagnostics, check hospital branches, and book care inquiries \u2014 powered directly by thrumble.hospital ERP.",
+  "hero_subtitle": "Find board-certified MD/DO specialists across departments, explore CAP-accredited laboratory and radiology diagnostics, check medical center campuses, and book care inquiries \u2014 powered directly by thrumble.hospital ERP.",
   "hero_cta_text": "Book Appointment / Inquiry",
   "hero_cta_link": "/contact",
   "hero_secondary_cta_text": "Find a Specialist Doctor",
@@ -111,11 +111,11 @@ export const DEFAULT_CMS: CmsContent = {
     }
   ],
   "features_section_title": "Integrated Care Across Every Clinical Touchpoint",
-  "features_section_subtitle": "Seamless coordination from OPD registration and diagnostics to inpatient wards, pharmacy, and discharge.",
+  "features_section_subtitle": "Seamless coordination from outpatient registration and diagnostics to inpatient units, pharmacy, and discharge.",
   "features_json": [
     {
-      "title": "Multi-Specialty OPD & Consults",
-      "description": "Scheduled doctor time slots, digital prescriptions, and unified SMS/voice/video follow-ups.",
+      "title": "Multi-Specialty Outpatient Care",
+      "description": "Scheduled physician time slots, digital prescriptions, and unified SMS/voice/telehealth follow-ups.",
       "icon": "stethoscope",
       "badge": "Outpatient"
     },
@@ -154,22 +154,22 @@ export const DEFAULT_CMS: CmsContent = {
   "showcase_subtitle": "Synced directly with our thrumble.hospital Laravel ERP \u2014 browse active departments, specialist clinicians, medical services, and diagnostic exams.",
   "testimonials_json": [
     {
-      "name": "Harishankar Nair",
+      "name": "Robert Callahan",
       "role": "Cardiology Patient",
-      "organization": "OPD & Diagnostics",
+      "organization": "Outpatient & Diagnostics",
       "quote": "From booking my specialist slot to getting lab reports and follow-up SMS reminders, everything was calm and effortless.",
       "rating": 5
     },
     {
-      "name": "Dr. Farida Siddiqui",
-      "role": "Senior Consultant",
+      "name": "Dr. Megan Sorensen, MD",
+      "role": "Senior Attending Physician",
       "organization": "Internal Medicine",
       "quote": "Having patient histories, lab results, and radiology orders unified in thrumble.hospital lets us focus completely on clinical outcomes.",
       "rating": 5
     },
     {
-      "name": "Shalini Verma",
-      "role": "Caregiver",
+      "name": "Rebecca Torres",
+      "role": "Family Caregiver",
       "organization": "Inpatient Surgical Wing",
       "quote": "Transparent itemized billing, attentive nursing staff, and clear daily updates gave our family tremendous reassurance.",
       "rating": 5
@@ -178,28 +178,28 @@ export const DEFAULT_CMS: CmsContent = {
   "faq_json": [
     {
       "question": "Are the doctors, departments, and diagnostic tests listed live?",
-      "answer": "Yes. Our directory of doctors, clinical departments, medical services, lab tests, radiology exams, and branches is fetched live from thrumble.hospital ERP."
+      "answer": "Yes. Our directory of board-certified physicians, clinical departments, medical services, lab tests, radiology exams, and campuses is fetched live from thrumble.hospital ERP."
     },
     {
       "question": "How do I request an appointment or second opinion?",
-      "answer": "Fill out the Contact & Appointment Inquiry form on our Contact page; our front-desk team sees it immediately in the Hospital Admin Panel and confirms your slot."
+      "answer": "Fill out the Contact & Appointment Inquiry form on our Contact page; our patient access team sees it immediately in the Hospital Admin Panel and confirms your slot."
     },
     {
       "question": "Do you offer emergency care and ambulance support?",
-      "answer": "Yes, our Emergency & Trauma wing operates 24\u00d77. For immediate life-threatening emergencies, please call our Emergency Hotline directly."
+      "answer": "Yes, our Emergency & Trauma wing operates 24\u00d77. For immediate life-threatening emergencies, please dial 911 or visit the nearest Emergency Department immediately."
     },
     {
       "question": "Are my medical inquiries kept private?",
-      "answer": "Yes. All patient inquiries and clinical data are protected under strict healthcare confidentiality protocols."
+      "answer": "Yes. All patient inquiries and clinical records are protected under strict HIPAA and CCPA healthcare privacy standards."
     }
   ],
-  "cta_banner_title": "Need Specialist Guidance or a Preventive Checkup?",
-  "cta_banner_subtitle": "Reach our Patient Care Desk to schedule an OPD visit, health package, or tele-consultation.",
+  "cta_banner_title": "Need Specialist Guidance or a Preventive Screening?",
+  "cta_banner_subtitle": "Reach our Patient Care Desk to schedule an outpatient visit, preventive health panel, or telehealth consultation.",
   "cta_banner_button_text": "Reach Patient Care Desk",
   "cta_banner_button_link": "/contact",
   "about_title": "About thrumble.hospital",
   "about_subtitle": "Delivering ethical, evidence-based healthcare supported by unified clinical technology.",
-  "about_story": "thrumble.hospital brings together experienced specialists, compassionate nursing teams, modern diagnostics, and unified clinical communications under one roof. Powered by our comprehensive Hospital Management ERP, every department \u2014 from OPD appointments and pathology labs to radiology, pharmacy, and inpatient care \u2014 works in seamless harmony for better patient outcomes.",
+  "about_story": "thrumble.hospital brings together board-certified MD/DO specialists, compassionate nursing teams, modern diagnostics, and unified clinical communications under one roof. Powered by our comprehensive HIPAA-compliant Hospital Management ERP, every department \u2014 from outpatient appointments and pathology labs to radiology, pharmacy, and inpatient care \u2014 works in seamless harmony for better patient outcomes.",
   "mission": "To provide accessible, high-quality, patient-first medical care anchored in clinical excellence and transparent communication.",
   "vision": "To lead as a benchmark community hospital network where connected healthcare technology elevates healing and human dignity.",
   "values_json": [
@@ -218,28 +218,28 @@ export const DEFAULT_CMS: CmsContent = {
   ],
   "team_json": [
     {
-      "name": "Dr. Madhavan Krishnan, MD",
+      "name": "Dr. Steven Harrison, MD, FACC",
       "role": "Medical Director",
-      "bio": "22 years in internal medicine, hospital quality accreditation, and clinical governance."
+      "bio": "22 years in internal medicine, Joint Commission quality accreditation, and clinical governance."
     },
     {
-      "name": "Dr. Ayesha Qureshi, MS",
+      "name": "Dr. Claire Holloway, MD, FACS",
       "role": "Chief of Surgery & Critical Care",
       "bio": "Leads minimally invasive surgical programs and 24\u00d77 ICU protocols."
     },
     {
-      "name": "Suresh Menon",
+      "name": "Daniel Cooper, MHA",
       "role": "Chief Hospital Administrator",
-      "bio": "Oversees multi-branch hospital operations, patient services, and clinical ERP systems."
+      "bio": "Oversees multi-campus hospital operations, patient services, and HIPAA-compliant EHR systems."
     }
   ],
   "contact_email": "care@thrumble-hospital.org",
-  "contact_phone": "+91 44 4900 1080",
-  "contact_address": "14 Health Avenue, Anna Nagar East, Chennai, Tamil Nadu 600102",
-  "business_hours": "Emergency: 24\u00d77 | OPD: Mon \u2013 Sat, 8:00 AM \u2013 8:00 PM IST",
+  "contact_phone": "+1 (206) 555-0180",
+  "contact_address": "1400 Madison Street, Suite 200, Seattle, WA 98104",
+  "business_hours": "Emergency: 24\u00d77 | Outpatient: Mon \u2013 Sat, 7:30 AM \u2013 7:00 PM PST",
   "map_embed_url": "",
-  "privacy_policy_content": "## 1. Healthcare & Inquiry Information Collected\nWhen you submit an appointment request, feedback, or general inquiry through thrumble.hospital, we collect your name, contact details, preferred department or doctor, and non-emergency health inquiry notes.\n\n## 2. Clinical Confidentiality & Usage\nYour data is used strictly to schedule consultations, coordinate diagnostic services, respond to patient inquiries via our hospital admin desk, and deliver clinical care.\n\n## 3. Security of Electronic Medical Records\nMedical histories, prescriptions, lab results, and radiology reports are protected by strict role-based clinical permissions and audit logging.\n\n## 4. Non-Disclosure\nWe never sell patient data. Health information is disclosed only to treating clinicians, accredited diagnostic partners, insurers (when authorized by you), or as mandated by public health law.\n\n## 5. Patient Rights\nTo update your contact information or inquire about your medical records, contact our Medical Records Officer at care@thrumble-hospital.org.",
-  "terms_of_service_content": "## 1. Not a Substitute for Emergency Care\nThis website and its inquiry forms are intended for general hospital information and non-emergency appointment requests. In a medical emergency, call our emergency hotline or visit the nearest Emergency Department immediately.\n\n## 2. Doctor Availability & Schedules\nSpecialist directories, OPD timings, and service catalogs reflect live ERP listings and may occasionally adjust due to emergency surgeries or clinical rounds.\n\n## 3. Billing & Service Estimates\nFinal diagnostic, OPD, and inpatient charges are governed by the hospital's official tariff schedule and clinical requirements determined by your treating physician.\n\n## 4. Intellectual Property\nAll clinical articles, branding, and portal materials belong to thrumble.hospital.\n\n## 5. Governing Law\nThese terms are governed by the laws of India, under the jurisdiction of courts in Chennai, Tamil Nadu.",
+  "privacy_policy_content": "## 1. Healthcare & Inquiry Information Collected\nWhen you submit an appointment request, feedback, or general inquiry through thrumble.hospital, we collect your name, contact details, preferred department or physician, and non-emergency health inquiry notes.\n\n## 2. HIPAA & CCPA Compliance\nProtected Health Information (PHI) is handled strictly in accordance with the Health Insurance Portability and Accountability Act (HIPAA) and applicable state privacy laws including the California Consumer Privacy Act (CCPA). Your data is used to schedule consultations, coordinate diagnostics, respond to inquiries, and deliver clinical care.\n\n## 3. Security of Electronic Health Records\nMedical histories, e-prescriptions, lab results, and radiology reports are protected by end-to-end encryption, role-based clinical permissions, and audit logging.\n\n## 4. Non-Disclosure\nWe never sell patient data. Health information is disclosed only to treating clinicians, CAP-accredited diagnostic partners, health insurers (when authorized by you), or as mandated by U.S. federal and state public health law.\n\n## 5. Patient Rights\nTo request your Notice of Privacy Practices, update your contact information, or obtain copies of your medical records, contact our Privacy & Medical Records Officer at care@thrumble-hospital.org.",
+  "terms_of_service_content": "## 1. Not a Substitute for Emergency Care\nThis website and its inquiry forms are intended for general medical center information and non-emergency appointment requests. In a medical emergency, dial 911 or visit the nearest Emergency Department immediately.\n\n## 2. Physician Availability & Schedules\nSpecialist directories, outpatient hours, and service catalogs reflect live EHR listings and may occasionally adjust due to emergency procedures or clinical rounds.\n\n## 3. Billing, Insurance & Good Faith Estimates\nFinal diagnostic, outpatient, and inpatient charges are governed by our published chargemaster, your health insurance benefit terms, and the federal No Surprises Act Good Faith Estimate guidelines.\n\n## 4. Intellectual Property\nAll clinical articles, branding, and portal materials belong to thrumble.hospital.\n\n## 5. Governing Law\nThese terms are governed by the laws of the State of Washington and applicable U.S. federal healthcare regulations, under the jurisdiction of courts in King County, Washington.",
   "footer_description": "Multi-specialty hospital & unified clinical care network powered by thrumble.hospital ERP.",
   "social_links_json": {
     "linkedin": "https://linkedin.com/company/hospital-erp",
@@ -295,52 +295,52 @@ export const FALLBACK_ERP: Record<string, any> = {
   "doctors": [
     {
       "id": 1,
-      "name": "Dr. Madhavan Krishnan",
+      "name": "Dr. Steven Harrison, MD",
       "department": "Cardiology & Interventional Heart Care",
-      "profile": "MD, DM (Cardiology) \u2022 22 Yrs Experience",
-      "email": "m.krishnan@thrumble-hospital.org",
-      "phone": "+91 44 4900 1081"
+      "profile": "MD, FACC (Board-Certified Cardiology) \u2022 22 Yrs \u2022 $225 Consult",
+      "email": "s.harrison@thrumble-hospital.org",
+      "phone": "+1 (206) 555-0181"
     },
     {
       "id": 2,
-      "name": "Dr. Ayesha Qureshi",
+      "name": "Dr. Claire Holloway, MD",
       "department": "Orthopedics & Joint Replacement",
-      "profile": "MS (Ortho), Fellowship Joint Arthroplasty \u2022 17 Yrs",
-      "email": "a.qureshi@thrumble-hospital.org",
-      "phone": "+91 44 4900 1082"
+      "profile": "MD, FAAOS (Orthopedic Surgery) \u2022 17 Yrs \u2022 $250 Consult",
+      "email": "c.holloway@thrumble-hospital.org",
+      "phone": "+1 (206) 555-0182"
     },
     {
       "id": 3,
-      "name": "Dr. Raghavendra Rao",
+      "name": "Dr. Samuel Kwon, DO",
       "department": "Neurology & Stroke Center",
-      "profile": "MD, DM (Neurology) \u2022 15 Yrs Experience",
-      "email": "r.rao@thrumble-hospital.org",
-      "phone": "+91 44 4900 1083"
+      "profile": "DO, FAAN (Board-Certified Neurology) \u2022 15 Yrs \u2022 $240 Consult",
+      "email": "s.kwon@thrumble-hospital.org",
+      "phone": "+1 (206) 555-0183"
     },
     {
       "id": 4,
-      "name": "Dr. Meera Sundaram",
+      "name": "Dr. Elena Martinez, MD",
       "department": "Pediatrics & Neonatology (NICU)",
-      "profile": "MD (Pediatrics), IAP Fellow \u2022 14 Yrs Experience",
-      "email": "m.sundaram@thrumble-hospital.org",
-      "phone": "+91 44 4900 1084"
+      "profile": "MD, FAAP (Board-Certified Pediatrics) \u2022 14 Yrs \u2022 $150 Consult",
+      "email": "e.martinez@thrumble-hospital.org",
+      "phone": "+1 (206) 555-0184"
     }
   ],
   "services": [
     {
       "id": 1,
-      "title": "Executive Full-Body Preventive Checkup",
-      "description": "65+ blood biomarkers, lipid & thyroid panel, ECG, ultrasound, and physician review."
+      "title": "Executive Preventive Health Panel ($695)",
+      "description": "65+ blood biomarkers, lipid & thyroid panel, ECG, ultrasound, and board-certified physician review."
     },
     {
       "id": 2,
-      "title": "24\u00d77 Trauma & Cardiac Emergency",
-      "description": "Rapid triage bay, ACLS ambulances, and immediate specialist mobilization."
+      "title": "Comprehensive Cardiac & Metabolic Screening ($395)",
+      "description": "Fasting lipid profile, HbA1c, high-sensitivity CRP, resting ECG, and preventive cardiology consult."
     },
     {
       "id": 3,
-      "title": "Tele-Consultation & Video Follow-Ups",
-      "description": "Consult your hospital specialist remotely with synced digital prescriptions."
+      "title": "Telehealth & Video Follow-Ups ($150)",
+      "description": "Consult your specialist remotely via HIPAA-compliant video with synced e-prescriptions."
     }
   ],
   "radiology_exams": [
@@ -372,16 +372,16 @@ export const FALLBACK_ERP: Record<string, any> = {
   "branches": [
     {
       "id": 1,
-      "name": "Anna Nagar Main Tertiary Hospital",
-      "address": "14 Health Avenue, Anna Nagar East, Chennai",
-      "phone": "+91 44 4900 1080",
+      "name": "Seattle First Hill Medical Center",
+      "address": "1400 Madison Street, Seattle, WA 98104",
+      "phone": "+1 (206) 555-0180",
       "active": true
     },
     {
       "id": 2,
-      "name": "OMR Specialty Clinic & Diagnostics",
-      "address": "IT Expressway, Sholinganallur, Chennai",
-      "phone": "+91 44 4900 1090",
+      "name": "Bellevue Eastside Outpatient & Diagnostics",
+      "address": "10500 NE 8th Street, Bellevue, WA 98004",
+      "phone": "+1 (425) 555-0190",
       "active": true
     }
   ]

@@ -15,9 +15,9 @@ const fontBody = Nunito_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "thrumble.hospital — Multi-Specialty Hospital & Unified Clinical Care ERP",
+  title: "thrumble.hospital — Multi-Specialty Medical Center & HIPAA-Compliant EHR",
   description:
-    "Find specialist doctors across departments, explore NABL-grade laboratory and radiology diagnostics, check hospital branches, and book care inquiries — powered directly by thrumble.hospital ERP.",
+    "Find board-certified MD/DO specialists across departments, explore CAP-accredited laboratory and radiology diagnostics, check medical center campuses, and book care inquiries — powered directly by thrumble.hospital ERP.",
 };
 
 export default function RootLayout({
