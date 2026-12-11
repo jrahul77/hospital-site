@@ -1,5 +1,11 @@
 @import "tailwindcss";
 
+:root {
+  --font-display: "Outfit";
+  --font-body: "Nunito Sans";
+}
+
+
 @theme inline {
   --font-display: var(--font-display), "Outfit", ui-sans-serif, system-ui, sans-serif;
   --font-sans: var(--font-body), "Nunito Sans", ui-sans-serif, system-ui, sans-serif;

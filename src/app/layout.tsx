@@ -1,19 +1,6 @@
 import type { Metadata } from "next";
-import { Outfit, Nunito_Sans } from "next/font/google";
 import "./globals.css";
 import { BRAND_LOGO_TEXT } from "@/lib/defaults";
-
-const fontDisplay = Outfit({
-  subsets: ["latin"],
-  weight: ["500", "600", "700", "800"],
-  variable: "--font-display",
-});
-
-const fontBody = Nunito_Sans({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-body",
-});
 
 export const metadata: Metadata = {
   title: `${BRAND_LOGO_TEXT} — Multi-Specialty Medical Center & HIPAA-Compliant EHR`,
@@ -27,7 +14,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${fontDisplay.variable} ${fontBody.variable}`}>
+    <html lang="en">
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Nunito+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+      </head>
       <body className="font-sans bg-white text-[#132A28] antialiased selection:bg-[#E6F4F0] selection:text-[#0D5C56]">
         {children}
       </body>
