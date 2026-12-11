@@ -184,14 +184,6 @@ export default async function HomePage() {
                 <div className="text-[#4B6663] leading-relaxed">
                   Need to update this homepage copy? Edit directly in Laravel Admin &rarr; Website CMS.
                 </div>
-                <a
-                  href={`${apiBaseUrl}/website-cms`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="shrink-0 px-3.5 py-1.5 rounded-full bg-white text-[#0D5C56] border border-[#D5E8E3] font-semibold hover:bg-[#0D5C56] hover:text-white hover:border-[#0D5C56] transition"
-                >
-                  Edit CMS
-                </a>
               </div>
             </div>
           </div>

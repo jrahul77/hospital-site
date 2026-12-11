@@ -102,7 +102,7 @@ export function Navbar({
           </span>
 
           <a
-            href={apiBaseUrl}
+            href="https://hospital.themestacker.com"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0D5C56] hover:bg-[#F2F9F7] px-3.5 py-2 rounded-full border border-[#D5E8E3] transition"
@@ -148,7 +148,7 @@ export function Navbar({
           })}
           <div className="pt-3 mt-2 border-t border-[#D5E8E3] flex flex-col gap-2.5">
             <a
-              href={apiBaseUrl}
+              href="https://hospital.themestacker.com"
               target="_blank"
               rel="noopener noreferrer"
               className="w-full text-center px-4 py-2.5 rounded-full text-xs font-semibold border border-[#D5E8E3] text-[#0D5C56] hover:bg-[#F2F9F7] transition"

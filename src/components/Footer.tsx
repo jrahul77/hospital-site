@@ -1,9 +1,9 @@
 import Link from "next/link";
-import { Mail, Phone, MapPin, Clock, ExternalLink, HeartPulse } from "lucide-react";
+import { Mail, Phone, MapPin, Clock, HeartPulse } from "lucide-react";
 import { APP_CONFIG, FOOTER_CREDITS } from "@/lib/defaults";
 import type { CmsContent } from "@/lib/types";
 
-export function Footer({ cms, apiBaseUrl }: { cms: CmsContent; apiBaseUrl: string }) {
+export function Footer({ cms }: { cms: CmsContent; apiBaseUrl?: string }) {
   return (
     <footer className="bg-[#EBF6F3] text-[#4B6663] border-t border-[#D5E8E3]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
@@ -19,14 +19,6 @@ export function Footer({ cms, apiBaseUrl }: { cms: CmsContent; apiBaseUrl: strin
           <p className="text-sm text-[#4B6663] leading-relaxed">
             {cms.footer_description || cms.tagline}
           </p>
-          <a
-            href={`${apiBaseUrl}/website-cms`}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0D5C56] bg-white hover:bg-[#0D5C56] hover:text-white border border-[#D5E8E3] px-3.5 py-2 rounded-full transition"
-          >
-            Manage Content in Laravel CMS <ExternalLink className="w-3.5 h-3.5" />
-          </a>
         </div>
 
         <div>
@@ -56,7 +48,7 @@ export function Footer({ cms, apiBaseUrl }: { cms: CmsContent; apiBaseUrl: strin
             </li>
             <li>
               <a
-                href={apiBaseUrl}
+                href="https://hospital.themestacker.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-[#0D5C56] transition"
